@@ -6,7 +6,7 @@ services:
 
   ### PROMETHEUS
   prometheus:
-    image: prom/prometheus:v3.4.2
+    image: prom/prometheus:v3.17.0
     volumes:
       - ./prometheus/:/etc/prometheus/
       - prometheus_data:/prometheus
